@@ -1,0 +1,44 @@
+{
+  "id": "P-0008",
+  "source_idea_id": "I-0018",
+  "name": "Apps installed in user context",
+  "problem": "Los usuarios no tienen visibilidad de las aplicaciones instaladas en su contexto, lo que dificulta la gestión y optimización de su uso.",
+  "audience": "Usuarios de micro-SaaS que buscan mejorar la gestión de sus aplicaciones y optimizar su flujo de trabajo.",
+  "mvp": "Una herramienta que muestra todas las aplicaciones instaladas en el contexto del usuario, permitiendo la gestión y optimización de su uso.",
+  "stack": [
+    "React",
+    "Node.js",
+    "MongoDB"
+  ],
+  "roadmap": [
+    "Investigar las necesidades del usuario",
+    "Desarrollar la interfaz de usuario",
+    "Implementar la funcionalidad de gestión de aplicaciones"
+  ],
+  "risks": [
+    "Falta de interés del usuario",
+    "Dificultades técnicas en la integración de aplicaciones",
+    "Competencia en el mercado"
+  ],
+  "category": "general",
+  "priority": "alta",
+  "source": "reddit",
+  "status": "draft",
+  "notes": "",
+  "plan_generated_at": "2026-05-06T19:06:30.359539Z",
+  "build_generated_at": null,
+  "build_path": "",
+  "build_template": "",
+  "build_status": "not_built",
+  "audit_generated_at": null,
+  "audit_status": "",
+  "audit_summary": "",
+  "audit_report_path": "",
+  "llm_audit_generated_at": null,
+  "llm_audit_status": "",
+  "llm_audit_summary": "",
+  "llm_audit_report_path": "",
+  "llm_audit_model": "",
+  "created_at": "2026-05-06T19:06:24.849586Z",
+  "updated_at": "2026-05-06T19:06:30.359544Z"
+}
